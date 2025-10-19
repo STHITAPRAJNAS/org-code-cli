@@ -1,0 +1,24 @@
+[project]
+name = "code-architect-cli"
+version = "0.1.0"
+description = "A CLI for context-aware code generation and modification."
+authors = [{ name = "Gemini", email = "gemini@google.com" }]
+dependencies = [
+    "google-generativeai",
+    "python-dotenv",
+    "fire",
+    "requests",
+    "llama-index",
+    "llama-index-embeddings-google",
+    "llama-index-vector-stores-faiss",
+    "faiss-cpu",
+    "tree-sitter",
+    "tree-sitter-languages",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+
+[project.scripts]
+code-architect = "code_architect.main:cli"

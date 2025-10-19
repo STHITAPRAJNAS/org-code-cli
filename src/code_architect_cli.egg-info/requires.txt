@@ -1,0 +1,13 @@
+google-generativeai
+python-dotenv
+fire
+requests
+llama-index
+llama-index-embeddings-google
+llama-index-vector-stores-faiss
+faiss-cpu
+tree-sitter
+tree-sitter-languages
+
+[dev]
+pytest
