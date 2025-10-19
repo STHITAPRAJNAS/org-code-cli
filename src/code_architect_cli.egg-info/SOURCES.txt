@@ -2,6 +2,7 @@ README.md
 pyproject.toml
 src/code_architect/__init__.py
 src/code_architect/main.py
+src/code_architect/prompts.py
 src/code_architect_cli.egg-info/PKG-INFO
 src/code_architect_cli.egg-info/SOURCES.txt
 src/code_architect_cli.egg-info/dependency_links.txt

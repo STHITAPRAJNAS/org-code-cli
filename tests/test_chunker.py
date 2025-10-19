@@ -51,7 +51,7 @@ public class MyClass {
 def test_python_chunking(chunker):
     """Test that Python code is chunked into class and function nodes."""
     doc = Document(text=PYTHON_CODE, metadata={"file_path": "test.py"})
-    nodes = chunker._get_semantic_nodes(doc)
+    nodes = chunker.get_nodes_from_documents([doc])
     
     # Expect 1 class and 3 functions = 4 nodes
     assert len(nodes) == 4
@@ -63,7 +63,7 @@ def test_python_chunking(chunker):
 def test_java_chunking(chunker):
     """Test that Java code falls back to a single chunk."""
     doc = Document(text=JAVA_CODE, metadata={"file_path": "test.java"})
-    nodes = chunker._get_semantic_nodes(doc)
+    nodes = chunker.get_nodes_from_documents([doc])
     
     # Expect 1 node for the whole file due to fallback
     assert len(nodes) == 1
@@ -76,7 +76,7 @@ def test_unsupported_language_chunking(chunker):
     """Test that unsupported languages fall back to a single chunk."""
     xml_code = "<root><item>Hello</item></root>"
     doc = Document(text=xml_code, metadata={"file_path": "test.xml"})
-    nodes = chunker._get_semantic_nodes(doc)
+    nodes = chunker.get_nodes_from_documents([doc])
     
     # Expect 1 node for the whole file
     assert len(nodes) == 1

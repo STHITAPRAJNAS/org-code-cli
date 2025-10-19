@@ -3,7 +3,6 @@ Name: code-architect-cli
 Version: 0.1.0
 Summary: A CLI for context-aware code generation and modification.
 Author-email: Gemini <gemini@google.com>
-Requires-Dist: google-generativeai
 Requires-Dist: python-dotenv
 Requires-Dist: fire
 Requires-Dist: requests
@@ -13,5 +12,7 @@ Requires-Dist: llama-index-vector-stores-faiss
 Requires-Dist: faiss-cpu
 Requires-Dist: tree-sitter
 Requires-Dist: tree-sitter-languages
+Requires-Dist: rich
+Requires-Dist: google-adk
 Provides-Extra: dev
 Requires-Dist: pytest; extra == "dev"

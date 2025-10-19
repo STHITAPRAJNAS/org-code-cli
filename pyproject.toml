@@ -4,7 +4,6 @@ version = "0.1.0"
 description = "A CLI for context-aware code generation and modification."
 authors = [{ name = "Gemini", email = "gemini@google.com" }]
 dependencies = [
-    "google-generativeai",
     "python-dotenv",
     "fire",
     "requests",
@@ -14,6 +13,8 @@ dependencies = [
     "faiss-cpu",
     "tree-sitter",
     "tree-sitter-languages",
+    "rich",
+    "google-adk",
 ]
 
 [project.optional-dependencies]
